@@ -1,0 +1,133 @@
+{
+  "secilen": {
+    "lower": true,
+    "stem": true,
+    "min_ratio": 0.1
+  },
+  "dev": {
+    "boundary_type": {
+      "Process": {
+        "precision": 0.18471337579617833,
+        "recall": 0.06373626373626373,
+        "f1-score": 0.09477124183006536,
+        "support": 455.0
+      },
+      "Task": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 137.0
+      },
+      "Material": {
+        "precision": 0.3277310924369748,
+        "recall": 0.20818505338078291,
+        "f1-score": 0.2546245919477693,
+        "support": 562.0
+      },
+      "overall": {
+        "precision": 0.2765151515151515,
+        "recall": 0.1265164644714038,
+        "f1-score": 0.17360285374554102,
+        "support": 1154.0
+      }
+    },
+    "boundary_only": {
+      "KEYPHRASE-NOTYPES": {
+        "precision": 0.30492424242424243,
+        "recall": 0.13951473136915077,
+        "f1-score": 0.19143876337693222,
+        "support": 1154.0
+      },
+      "overall": {
+        "precision": 0.30492424242424243,
+        "recall": 0.13951473136915077,
+        "f1-score": 0.19143876337693222,
+        "support": 1154.0
+      }
+    }
+  },
+  "test": {
+    "boundary_type": {
+      "Process": {
+        "precision": 0.21606648199445982,
+        "recall": 0.08176100628930817,
+        "f1-score": 0.11863117870722434,
+        "support": 954.0
+      },
+      "Material": {
+        "precision": 0.15066469719350073,
+        "recall": 0.11283185840707964,
+        "f1-score": 0.12903225806451613,
+        "support": 904.0
+      },
+      "Task": {
+        "precision": 0.1276595744680851,
+        "recall": 0.031088082901554404,
+        "f1-score": 0.05,
+        "support": 193.0
+      },
+      "overall": {
+        "precision": 0.17142857142857143,
+        "recall": 0.09068746952705997,
+        "f1-score": 0.11862244897959184,
+        "support": 2051.0
+      }
+    },
+    "boundary_only": {
+      "KEYPHRASE-NOTYPES": {
+        "precision": 0.22211981566820277,
+        "recall": 0.11750365675280351,
+        "f1-score": 0.15369897959183673,
+        "support": 2051.0
+      },
+      "overall": {
+        "precision": 0.22211981566820277,
+        "recall": 0.11750365675280351,
+        "f1-score": 0.15369897959183673,
+        "support": 2051.0
+      }
+    }
+  },
+  "test_suzgecsiz": {
+    "boundary_type": {
+      "Process": {
+        "precision": 0.13355048859934854,
+        "recall": 0.0859538784067086,
+        "f1-score": 0.10459183673469388,
+        "support": 954.0
+      },
+      "Material": {
+        "precision": 0.08598265895953758,
+        "recall": 0.13163716814159293,
+        "f1-score": 0.10402097902097902,
+        "support": 904.0
+      },
+      "Task": {
+        "precision": 0.0375,
+        "recall": 0.031088082901554404,
+        "f1-score": 0.0339943342776204,
+        "support": 193.0
+      },
+      "overall": {
+        "precision": 0.09592215013901761,
+        "recall": 0.10092637737688932,
+        "f1-score": 0.09836065573770492,
+        "support": 2051.0
+      }
+    },
+    "boundary_only": {
+      "KEYPHRASE-NOTYPES": {
+        "precision": 0.12140871177015755,
+        "recall": 0.12774256460263286,
+        "f1-score": 0.12449512948443811,
+        "support": 2051.0
+      },
+      "overall": {
+        "precision": 0.12140871177015755,
+        "recall": 0.12774256460263286,
+        "f1-score": 0.12449512948443811,
+        "support": 2051.0
+      }
+    }
+  }
+}

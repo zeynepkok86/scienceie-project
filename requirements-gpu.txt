@@ -1,0 +1,5 @@
+# BERT/SciBERT aşaması için ek paketler (NVIDIA GPU).
+# PyTorch CUDA sürümüyle birlikte ayrı kurulur:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements-gpu.txt
+transformers==5.27.1

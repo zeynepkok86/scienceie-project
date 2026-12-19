@@ -1,0 +1,243 @@
+{
+  "secilen": {
+    "gaz": true,
+    "c1": 0.1,
+    "c2": 0.1
+  },
+  "dev": {
+    "boundary_type": {
+      "Task": {
+        "precision": 0.19444444444444445,
+        "recall": 0.10218978102189781,
+        "f1-score": 0.1339712918660287,
+        "support": 137.0
+      },
+      "Process": {
+        "precision": 0.423728813559322,
+        "recall": 0.32967032967032966,
+        "f1-score": 0.37082818294190356,
+        "support": 455.0
+      },
+      "Material": {
+        "precision": 0.5609756097560976,
+        "recall": 0.3683274021352313,
+        "f1-score": 0.4446831364124597,
+        "support": 562.0
+      },
+      "overall": {
+        "precision": 0.4666666666666667,
+        "recall": 0.3214904679376083,
+        "f1-score": 0.3807080554130323,
+        "support": 1154.0
+      }
+    },
+    "boundary_only": {
+      "KEYPHRASE-NOTYPES": {
+        "precision": 0.5509433962264151,
+        "recall": 0.37954939341421146,
+        "f1-score": 0.4494612621857363,
+        "support": 1154.0
+      },
+      "overall": {
+        "precision": 0.5509433962264151,
+        "recall": 0.37954939341421146,
+        "f1-score": 0.4494612621857363,
+        "support": 1154.0
+      }
+    }
+  },
+  "test": {
+    "boundary_type": {
+      "Material": {
+        "precision": 0.36431784107946025,
+        "recall": 0.2688053097345133,
+        "f1-score": 0.30935709739019734,
+        "support": 904.0
+      },
+      "Process": {
+        "precision": 0.3805309734513274,
+        "recall": 0.27044025157232704,
+        "f1-score": 0.3161764705882353,
+        "support": 954.0
+      },
+      "Task": {
+        "precision": 0.07692307692307693,
+        "recall": 0.06217616580310881,
+        "f1-score": 0.06876790830945559,
+        "support": 193.0
+      },
+      "overall": {
+        "precision": 0.34177215189873417,
+        "recall": 0.250121891760117,
+        "f1-score": 0.28885135135135137,
+        "support": 2051.0
+      }
+    },
+    "boundary_only": {
+      "KEYPHRASE-NOTYPES": {
+        "precision": 0.46635576282478347,
+        "recall": 0.3412969283276451,
+        "f1-score": 0.39414414414414417,
+        "support": 2051.0
+      },
+      "overall": {
+        "precision": 0.46635576282478347,
+        "recall": 0.3412969283276451,
+        "f1-score": 0.39414414414414417,
+        "support": 2051.0
+      }
+    }
+  },
+  "top_features": [
+    [
+      "shape:XXx",
+      "O",
+      -3.556
+    ],
+    [
+      "pre3:ion",
+      "O",
+      -3.496
+    ],
+    [
+      "pre3:jer",
+      "B-Process",
+      2.973
+    ],
+    [
+      "-1:pad",
+      "B-Task",
+      2.763
+    ],
+    [
+      "-1:pad",
+      "O",
+      2.685
+    ],
+    [
+      "pre3:req",
+      "O",
+      2.528
+    ],
+    [
+      "w:fracture",
+      "B-Process",
+      2.45
+    ],
+    [
+      "pre3:wit",
+      "O",
+      2.355
+    ],
+    [
+      "suf3:pps",
+      "B-Material",
+      2.337
+    ],
+    [
+      "pre3:tha",
+      "O",
+      2.266
+    ],
+    [
+      "bigram-1:pl|method",
+      "O",
+      2.263
+    ],
+    [
+      "shape:XX",
+      "O",
+      -2.247
+    ],
+    [
+      "-1:pad",
+      "I-Material",
+      -2.237
+    ],
+    [
+      "pre3:whi",
+      "O",
+      2.228
+    ],
+    [
+      "pre3:oxi",
+      "O",
+      -2.218
+    ],
+    [
+      "-2:w:concentration",
+      "B-Material",
+      2.215
+    ],
+    [
+      "pre3:pit",
+      "O",
+      -2.214
+    ],
+    [
+      "w:corresponding",
+      "O",
+      2.208
+    ],
+    [
+      "pre3:mes",
+      "O",
+      -2.205
+    ],
+    [
+      "-1:digit",
+      "B-Process",
+      -2.164
+    ],
+    [
+      "w:permeability",
+      "B-Process",
+      2.163
+    ],
+    [
+      "shape:Xx",
+      "B-Material",
+      2.142
+    ],
+    [
+      "w:simulations",
+      "B-Process",
+      2.129
+    ],
+    [
+      "suf4:rbon",
+      "B-Material",
+      2.122
+    ],
+    [
+      "suf3:bon",
+      "B-Material",
+      2.122
+    ],
+    [
+      "bigram+1:film|.",
+      "O",
+      2.112
+    ],
+    [
+      "pre3:the",
+      "B-Material",
+      -2.104
+    ],
+    [
+      "bigram+1:performance|of",
+      "O",
+      -2.101
+    ],
+    [
+      "w:incubated",
+      "B-Process",
+      2.094
+    ],
+    [
+      "pre3:yli",
+      "B-Material",
+      2.092
+    ]
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "stats": {
+    "train": {
+      "belge": 350,
+      "cumle": 2366,
+      "belirtec": 66550,
+      "terim": 6732,
+      "Process": 2992,
+      "Task": 1132,
+      "Material": 2608,
+      "ort_terim_uzunlugu_belirtec": 3.08,
+      "uzun_terim_orani_5+": 0.175,
+      "cakisan_terim_cifti": 685,
+      "belirtec_sinirina_oturmayan": 54,
+      "cumle_sinirini_asan": 1,
+      "tekil_yuzey_bicim": 5571,
+      "birden_fazla_turde_gecen": 84
+    },
+    "dev": {
+      "belge": 50,
+      "cumle": 402,
+      "belirtec": 11542,
+      "terim": 1162,
+      "Process": 458,
+      "Task": 137,
+      "Material": 567,
+      "ort_terim_uzunlugu_belirtec": 2.67,
+      "uzun_terim_orani_5+": 0.138,
+      "cakisan_terim_cifti": 111,
+      "belirtec_sinirina_oturmayan": 3,
+      "cumle_sinirini_asan": 0,
+      "tekil_yuzey_bicim": 946,
+      "birden_fazla_turde_gecen": 5,
+      "egitimde_gorulen_tekil_terim_orani": 0.103
+    },
+    "test": {
+      "belge": 100,
+      "cumle": 807,
+      "belirtec": 22543,
+      "terim": 2052,
+      "Process": 954,
+      "Task": 194,
+      "Material": 904,
+      "ort_terim_uzunlugu_belirtec": 2.53,
+      "uzun_terim_orani_5+": 0.097,
+      "cakisan_terim_cifti": 181,
+      "belirtec_sinirina_oturmayan": 9,
+      "cumle_sinirini_asan": 0,
+      "tekil_yuzey_bicim": 1641,
+      "birden_fazla_turde_gecen": 15,
+      "egitimde_gorulen_tekil_terim_orani": 0.096
+    }
+  },
+  "bio_oracle": {
+    "dev/longest": {
+      "boundary_type_F1": 0.956,
+      "recall": 0.918
+    },
+    "dev/shortest": {
+      "boundary_type_F1": 0.961,
+      "recall": 0.928
+    },
+    "test/longest": {
+      "boundary_type_F1": 0.953,
+      "recall": 0.914
+    },
+    "test/shortest": {
+      "boundary_type_F1": 0.965,
+      "recall": 0.936
+    }
+  }
+}
