@@ -121,4 +121,4 @@ results/               tablolar, grafikler, örnek HTML
 ## Üretken yapay zekâ kullanımı
 
 Kodların yazımında ve sonuçların yorumlanmasında Anthropic'in Claude modelinden yardım alınmıştır; ayrıntılar raporda belirtilmiştir.
-Bütün deneyler proje yürütücüsünün bilgisayarında çalıştırılmış ve sonuçlar bu betiklerle üretilmiştir.
+Bütün deneyler proje ekibinin bilgisayarında çalıştırılmış ve sonuçlar bu betiklerle üretilmiştir.
